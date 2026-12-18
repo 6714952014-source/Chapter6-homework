@@ -1,8 +1,8 @@
 # Chapter 6 – Air Draw: วาดรูปกลางอากาศด้วยมือผ่านเว็บแคม
 
 ## ข้อมูลผู้จัดทำ
-- ชื่อ-นามสกุล: **(ใส่ชื่อ-นามสกุล)**
-- รหัสนักศึกษา: **(ใส่รหัสนักศึกษา)**
+- ชื่อ-นามสกุล: **วีรภัทร สิทธิประเสริฐ**
+- รหัสนักศึกษา: **6714952014**
 
 ## โมเดล AI ที่ใช้
 - **MediaPipe Hands** (Hand Landmark Detection, 21 จุดต่อมือ) โดย Google
@@ -46,4 +46,4 @@ python app.py --source hand.jpg                 # ไฟล์รูป: แส�
 > เครื่องที่ไม่มีเว็บแคมสามารถใช้มือถือเป็นกล้องผ่านแอป DroidCam หรือ IP Webcam (มือถือกับคอมต้องอยู่ Wi-Fi เดียวกัน) แล้วนำ URL ที่แอปแสดงมาใส่ใน `--source`
 
 ## รูปภาพผลการทำงาน (Screenshots / Demo)
-![demo](screenshot_0.png)
+<img width="720" height="960" alt="result" src="https://github.com/user-attachments/assets/df7bd2eb-63b0-4335-ae90-397dcd675dbc" />
